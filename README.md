@@ -82,22 +82,14 @@ Django开发框架搭建请参考：使用pycharm创建django项目讲解.doc
 qe2![输入图片说明](image34ser.png)
 ![输入图片说明](image234dsf.png)
 ![输入图片说明](imagehewf.png)
+![输入图片说明](image23sdf.png)
 
+## 推荐展示
+![输入图片说明](image1q2ew.png)
+![输入图片说明](image3rew.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## 代码展示
+![输入图片说明](image32we.png)
 
 
 
